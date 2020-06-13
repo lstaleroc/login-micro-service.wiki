@@ -9,7 +9,7 @@
 
 # Arquitectura (simplificada)
 
-![image info](./pictures/image.png)
+![image info](./arq_diagram.png)
 
 
 # Desarrollo del proyecto
