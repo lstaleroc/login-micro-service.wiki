@@ -9,7 +9,7 @@
 
 # Arquitectura (simplificada)
 
-![](https://drive.google.com/file/d/1brZJryx1ac-p3lPpfF_1WnqRRbT-P-FX/view?usp=sharing)
+![image info](./pictures/image.png)
 
 
 # Desarrollo del proyecto
