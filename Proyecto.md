@@ -14,7 +14,7 @@
 
 # Desarrollo del proyecto
 
-Se implemento un microservicio para realizar login cumpliendo con las siguientes caracteristicas:
+Se implementó un microservicio para realizar login cumpliendo con las siguientes caracteristicas:
 
 1. Aislamiento
 2. Autonomía
@@ -27,7 +27,7 @@ El repo de este proyecto esta se encuentra en:
 
 https://github.com/lstaleroc/login-micro-service
 
-No hay necesidad de correrlo  localmente ya que este mismo se desplego en heroku, el servicio  responde a esta URL cuando se realiza un POST Request:
+No hay necesidad de correrlo localmente, ya que este mismo se desplegó en Heroku, el servicio  responde a esta URL cuando se realiza un POST Request:
 
 https://fast-dusk-96798.herokuapp.com/login
 
@@ -41,7 +41,7 @@ La estructura del body es la siguiente:
 
 **Como se esta utilizando un dyno(free) en heroku, cuando se haga el primer post, se demora unos segundos ya que al ser free, el servicio permanece en reposo.**
 
-Se implemento una app sencilla en react native utilizando expo, ya que este "toolkit" permite desarrollar apps de una manera ágil y permitiendo generar un app híbrida (iOS / Android / Web).
+Se implementó una app sencilla en react native utilizando expo, ya que este "toolkit" permite desarrollar apps de una manera ágil y permitiendo generar un app híbrida (iOS / Android / Web).
 
 Para utilizar la app (frontend) que se implemento es necesario descargar la aplicación de expo:
 
@@ -57,7 +57,7 @@ https://expo.io/@lstaleroc/login-app
 
 _En iOS el QR se ecanea desde la app nartiva de camera, en Android el QR se escanea desde la apliación de expo._
 
-3. Posterior a esto se abrira la app de expo con el bundle implementado para el frontend.
+3. Posterior a esto, se abrirá la app con el bundle implementado para el frontend.
 
 
 # Prueba del proyecto
