@@ -9,7 +9,7 @@
 
 # Arquitectura (simplificada)
 
-![image info](./arq_diagram.png)
+![](https://user-images.githubusercontent.com/13784250/84556451-785d6c00-ace8-11ea-898d-24eb6375908e.png)
 
 
 # Desarrollo del proyecto
