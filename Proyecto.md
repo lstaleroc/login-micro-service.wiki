@@ -7,6 +7,10 @@
 ## FrontEnd
 * React Native
 
+# Arquitectura (simplificada)
+
+
+
 
 # Desarrollo del proyecto
 
@@ -74,8 +78,8 @@ Los usuarios con los que se puede realizar la prueba son:
 
 - Play es un framework que implementa MVC para desarrollo de aplicaciones web pero también es posible implementar servicios rest y de alguna forma simular un microservicio (aunque el framework no esta pensado para esto).
 - El acceso a la capa de datos se realiza por medio de un "Repository" lo que significa en otras palabras que estas estan expuestas por una interfaz.
-- El acceso al servicio se realiza de forma asincrona (CompletionStage).
+- El acceso al servicio se realiza de forma async (CompletionStage).
 - Se utilizo el patrón de dependency injection.
 - Las contraseñas se encriptan utilizando (SHA-512)
 - Todos los requests se hacen por HTPPS.
-
+- Por default se habilitan los filtros de CSRF y CORS.
