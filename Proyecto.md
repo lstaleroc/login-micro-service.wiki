@@ -39,6 +39,8 @@ La estructura del body es la siguiente:
 `"password" : "xxxxxxxxxx"`
 `}`
 
+**Como se esta utilizando un dyno(free) en heroku, cuando se haga el primer post, se demora unos segundos ya que al ser free, el servicio permanece en reposo.**
+
 Se implemento una app sencilla en react native utilizando expo, ya que este "toolkit" permite desarrollar apps de una manera ágil y permitiendo generar un app híbrida (iOS / Android / Web).
 
 Para utilizar la app (frontend) que se implemento es necesario descargar la aplicación de expo:
